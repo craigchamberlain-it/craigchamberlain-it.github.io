@@ -1,0 +1,11 @@
+---
+title: Save
+subtitle: Ctrl + S
+layout: modal
+img: /img/flashcards/windows10/ctrl-s.png
+category: training-card
+tag: windows10  
+---
+Hold the Control (Ctrl) Key and Press "S" for Save to save the file you are editing.
+
+For example a text document.

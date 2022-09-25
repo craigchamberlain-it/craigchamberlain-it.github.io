@@ -1,0 +1,11 @@
+---
+title: Open a Document
+subtitle: Command + O
+layout: modal
+img: /img/flashcards/mac-os/command-o.png
+category: training-card
+tag: mac-os  
+---
+Hold the Command Key and Press "O" for Open to open a file.
+
+For example open an existing text document from within your text editor such as word or pages.

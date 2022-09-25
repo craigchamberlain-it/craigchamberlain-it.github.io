@@ -1,0 +1,11 @@
+---
+title: Save
+subtitle: Command + S
+layout: modal
+img: /img/flashcards/mac-os/command-s.png
+category: training-card
+tag: mac-os  
+---
+Hold the Command Key and Press "S" for Save to save the file you are editing.
+
+For example a text document.

@@ -1,0 +1,11 @@
+---
+title: Create Tab
+subtitle: Ctrl + T
+layout: modal
+img: /img/flashcards/windows10/ctrl-t.png
+category: training-card
+tag: windows10  
+---
+Hold the Control (Ctrl) Key and Press "T" to create a new tab in your browser.
+
+For example a new tab to search for a topic you just discovered in your current tab.

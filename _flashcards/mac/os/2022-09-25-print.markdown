@@ -1,0 +1,11 @@
+---
+title: Print
+subtitle: Command + P
+layout: modal
+img: /img/flashcards/mac-os/command-p.png
+category: training-card
+tag: mac-os  
+---
+Hold the Command Key and Press "P" to print the file or website you are viewing or editing.
+ 
+For example the current page in your browser.

@@ -1,0 +1,10 @@
+---
+title: Find a Word or Phrase in a Document
+subtitle: Command + F
+layout: modal
+img: /img/flashcards/mac-os/command-f.png
+category: training-card
+---
+Hold the Command Key and Press "F" for Find to open a search box and find some text.
+
+For example the word "Share".

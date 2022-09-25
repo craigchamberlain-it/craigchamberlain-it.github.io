@@ -1,0 +1,11 @@
+---
+title: Create New Document or Window
+subtitle: Command + N
+layout: modal
+img: /img/flashcards/mac-os/command-n.png
+category: training-card
+tag: mac-os  
+---
+Hold the Control (Ctrl) Key and Press "N" for New to create a new file.
+
+For example create a blank document from within your text editor such as word.

@@ -1,0 +1,11 @@
+---
+title: Redo Previously Undone Action
+subtitle: Command + Shift + Z
+layout: modal
+img: /img/flashcards/mac-os/command-shift-z.png
+category: training-card
+tag: mac-os  
+---
+Hold the Command Key and the Shift Key and Press "Z" to redo previously "Undone" action.
+
+For example editing some text in a document.
